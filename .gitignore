@@ -1,0 +1,389 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.gitattributes
+.next/
+.cache/
+.craft/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Thumbs.db:encryptable
+/desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Docusaurus
+.docusaurus/
+.build/
+.babel-cache/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+coverage/
+.nyc_output
+.fusebox/
+.sencha/
+.happypack/
+.nuxt/
+.nx/cache/
+.nx/workspace-data/
+
+# ROS 2
+install/
+build/
+log/
+*.log
+*.gazebo*
+build_isolated/
+install_isolated/
+.devel_isolated/
+*.xml
+*.yaml
+*.yml
+.deps/
+*.so
+*.a
+*.dll
+*.dylib
+*.o
+*.a
+*.lib
+*.obj
+*.pdb
+*.exp
+*.ilk
+*.gcda
+*.gcno
+*.gcov
+*.profdata
+*.profraw
+*.coverage
+*.lcov
+*.dat
+*.bin
+*.out
+*.stackdump
+*.dump
+*.core
+*.crash
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.backup
+*.orig
+*.rej
+*.patch
+*.diff
+*.log
+*.log.*
+
+# Simulation files
+*.world
+*.sdf
+*.urdf
+*.stl
+*.dae
+*.obj
+*.fbx
+*.gltf
+*.glb
+*.blend
+*.ma
+*.mb
+*.max
+*.c4d
+*.3ds
+*.ply
+
+# Isaac related
+isaac_ros_ws/
+.isaac/
+isaac-sim/
+_isaac_sim/
+
+# Unity (if used)
+Library/
+Temp/
+Obj/
+Logs/
+MemoryCaptures/
+Build/
+UserSettings/
+*.pidb
+*.userprefs
+*.unityproj
+*.sln
+*.csproj
+*.user
+*.tmp
+*.log
+.vs/
+Library/
+ProjectSettings/
+Packages/
+*.meta
+
+# Generated documentation
+docs/_build/
+docs/api/
+docs/build/
+
+# Editor and IDE settings
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets and config
+secrets/
+config.json
+.env*
+.credentials
+*.pem
+*.key
+*.crt
+*.cert
+credentials.json
+config.yaml
+config.yml
+.local/
+settings.json
+
+# CI/CD
+.semaphore/
+.circleci/
+.github/
+.jit/
+buildkite/
+.codeclimate.yml
+.codecov.yml
+.coveralls.yml
+.travis.yml
+.appveyor.yml
+.gitlab-ci.yml
+.drone.yml
+.shippable.yml
+.azure-pipelines.yml
+.wercker/
+.concourse/
+.jenkins/
+.teamcity/
+.bamboo/
+.codeship/
+.buildkite/
+.circleci/
+.semaphore/
+.review/
+.mergify/
+.changeset/
+.changelog/
+.commitlintrc
+.eslintrc
+.prettierrc
+.stylelintrc
+.jshintrc
+.jscsrc
+.eslintignore
+.prettierignore
+.stylelintignore
+.editorconfig
+.gitattributes
+.nvmrc
+.yarnrc
+.pnp.js
+.pnp.cjs
+.pnp.loader.mjs
+.yarn/
+.pnp/
+node_modules/
+dist/
+build/
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Development
+.nyc_output
+coverage/
+.nyc_output/
+.replay/
+.cucumber/
+allure-results/
+.cypress/
+cypress/screenshots/
+cypress/videos/
+test-results/
+.junit/
+.maven/
+.gradle/
+.gradle/
+.gradle-wrapper/
+.mvn/
+mvnw
+mvnw.cmd
+.m2/
+.ivy2/
+.cargo/
+.target/
+.nuget/
+packages/
+packages.lock.json

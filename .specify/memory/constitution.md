@@ -1,55 +1,73 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: 1.0.0 → 1.1.0
+Modified principles: [PRINCIPLE_1_NAME] → Technical Accuracy and ROS 2 Alignment
+                    [PRINCIPLE_2_NAME] → Clear Explanations for Advanced Students
+                    [PRINCIPLE_3_NAME] → Simulation-First Learning
+                    [PRINCIPLE_4_NAME] → Reproducible Setups
+                    [PRINCIPLE_5_NAME] → Modular Academic Structure
+                    [PRINCIPLE_6_NAME] → Docusaurus Deployment Standard
+Added sections: Additional Constraints, Development Workflow
+Removed sections: None
+Templates requiring updates:
+  - .specify/templates/plan-template.md ⚠ pending
+  - .specify/templates/spec-template.md ⚠ pending
+  - .specify/templates/tasks-template.md ⚠ pending
+Follow-up TODOs: None
+-->
+# AI/Spec-Driven Book Creation – Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Technical Accuracy and ROS 2 Alignment
+All content must maintain technical accuracy aligned with ROS 2, Gazebo, Unity, and NVIDIA Isaac standards; Code examples must be verified against current versions of these frameworks; Technical explanations must reflect real-world implementation practices in humanoid robotics.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clear Explanations for Advanced Students
+All content must be accessible to senior CS/AI students; Complex concepts should be broken down with step-by-step explanations; Theoretical concepts must be connected to practical implementations; Mathematical foundations should be presented with intuitive explanations.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Simulation-First Learning
+All concepts must be demonstrated through simulation environments before real-world applications; Hands-on learning experiences are prioritized over theoretical exposition alone; Simulation setups must be provided with detailed instructions and troubleshooting guides; Students should be able to replicate experiments in controlled environments.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Reproducible Setups and Commands
+All development environments and simulation setups must be fully reproducible; Detailed installation and configuration instructions must be provided; Commands and code examples must be tested and verified; Version compatibility must be clearly documented.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Modular Structure Aligned with Academic Quarters
+Content must be organized in modular sections that align with academic quarter systems; Each module should be self-contained while building on previous concepts; Learning objectives must be clearly defined for each module; Assessment criteria should be established for each academic period.
 
-### [PRINCIPLE_6_NAME]
+### Docusaurus Deployment Standard
+All content must be compatible with Docusaurus for GitHub Pages deployment; Markdown formatting must follow Docusaurus standards; Navigation and organization must support the documentation site structure; Content should be optimized for web-based reading and search.
 
+## Additional Constraints
 
-[PRINCIPLE__DESCRIPTION]
+Technology Stack Requirements:
+- Primary content format: Markdown compatible with Docusaurus
+- Code examples: Python (rclpy, ROS 2) for robotics implementations
+- Diagrams: Described textually with optional visual representations
+- Deployment: GitHub Pages with Docusaurus framework
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Content Standards:
+- Educational focus on Physical AI and Embodied Intelligence
+- Target audience: Advanced AI, Robotics, and Software Engineering students
+- Hands-on labs and exercises must be included with each module
+- Step-by-step tutorials must be provided for complex implementations
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Content Creation Process:
+- All content must follow spec-driven development practices
+- Specifications must be created before implementation
+- Tasks must be broken down into testable, incremental steps
+- Each feature must include acceptance criteria and validation steps
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Review and Quality Process:
+- Technical accuracy must be verified by subject matter experts
+- Code examples must be tested in actual environments
+- Educational effectiveness must be validated through user feedback
+- All content must pass accessibility and readability standards
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs all aspects of the AI/Spec-Driven Book Creation project for Physical AI & Humanoid Robotics; All project decisions must align with these core principles; Amendments to this constitution require explicit documentation and approval; All contributors must adhere to these standards when creating content or making technical decisions; Development practices must follow the spec-driven approach with proper documentation at each stage.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All pull requests and reviews must verify compliance with these principles; Code examples must be tested against current ROS 2 and simulation environments; Content must be structured to support the academic quarter system; Use spec-driven templates for all feature development and documentation.
+
+**Version**: 1.1.0 | **Ratified**: 2025-12-15 | **Last Amended**: 2025-12-15
