@@ -15,14 +15,14 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://Dell.github.io', // Replace with your GitHub Pages URL
+  url: 'https://Fareehaimran31.github.io', // Replace with your GitHub Pages URL
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/my-ai-book/', // Adjust based on your repository name
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'Dell', // Usually your GitHub org/user name.
+  organizationName: 'Fareehaimran31', // Usually your GitHub org/user name.
   projectName: 'my-ai-book', // Usually your repo name. Should match the repository name.
 
   onBrokenLinks: 'warn',
@@ -89,7 +89,7 @@ const config: Config = {
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {
-          href: 'https://github.com/Dell/my-ai-book',
+          href: 'https://github.com/Fareehaimran31/my-ai-book',
           label: 'GitHub',
           position: 'right',
         },
@@ -145,7 +145,7 @@ const config: Config = {
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/Dell/my-ai-book',
+              href: 'https://github.com/Fareehaimran31/my-ai-book',
             },
           ],
         },
